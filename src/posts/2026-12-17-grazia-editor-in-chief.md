@@ -24,6 +24,8 @@ Grazie anche a Carla Vanni, perché sì e non potrebbe essere diversamente.
 
 In cover c’è scritto “desideri d'inverno”, che ognuno possa veder realizzati i suoi.
 
+![omarchy](https://piero.macchioni.cc/static/img/vault/inspo26.png)
+
 ---
 Cross posted → [Instagram](https://www.instagram.com/p/DhC4zHYA8Zb/)
 
