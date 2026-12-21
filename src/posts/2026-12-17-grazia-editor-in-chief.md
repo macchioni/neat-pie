@@ -7,7 +7,7 @@ tags: ["posts", "journalism", "grazia", "magazine"]
 layout: posts
 ---
 
-![omarchy](https://piero.macchioni.cc/static/img/vault/GRIT_2626_01-Cover-Edicola.png)
+![Grazia 26](https://piero.macchioni.cc/static/img/vault/GRIT_2626_01-Cover-Edicola.png)
 
 
 Oggi esce un numero di Grazia davvero speciale. L'ho diretto io per una serie di coincidenze che ancora fatico a spiegarmi.
@@ -24,7 +24,7 @@ Grazie anche a Carla Vanni, perché sì e non potrebbe essere diversamente.
 
 In cover c’è scritto “desideri d'inverno”, che ognuno possa veder realizzati i suoi.
 
-![omarchy](https://piero.macchioni.cc/static/img/vault/inspo26.png)
+![Grazia 26 moodboard](https://piero.macchioni.cc/static/img/vault/inspo26.png)
 
 ---
 Cross posted → [Instagram](https://www.instagram.com/p/DhC4zHYA8Zb/)
