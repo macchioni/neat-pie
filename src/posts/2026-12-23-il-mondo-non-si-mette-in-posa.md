@@ -9,7 +9,7 @@ layout: posts
 
 ![Photo by Elise Blanchard](https://piero.macchioni.cc/static/img/vault/posa2.jpg)
 
-[click](https://www.panos.co.uk/photography-projects/selling-girls-to-survive-drought/) to unblur
+▶︎ [click](https://www.panos.co.uk/photography-projects/selling-girls-to-survive-drought/) to unblur
 
 ---
 
