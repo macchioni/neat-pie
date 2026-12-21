@@ -2,12 +2,12 @@
 date: 2026-12-23
 title: "C'è un mondo che non si mette in posa"
 description: "Le spose bambine dell’Afghanistan fanno parte di una vasta umanità che facciamo fatica a vedere. Eppure il futuro di queste persone dipende anche dal nostro desiderio di avvicinarci a ciò che non conosciamo"
-image: "https://piero.macchioni.cc/images/vault/mondo-in-posa.png"
+image: "https://piero.macchioni.cc/static/img/vault/mondo-in-posa.png"
 tags: ["posts", "journalism", "grazia", "magazine"]
 layout: posts
 ---
 
-![Photo by Elise Blanchard](https://piero.macchioni.cc/images/vault/mondo-in-posa.png)
+![Photo by Elise Blanchard](https://piero.macchioni.cc/static/img/vault/mondo-in-posa.png)
 
 Ecco dove erano finite le donne afghane. Quelle che i media rappresentano sempre con una figura senza volto nascosta da uno scolorito burqa blu. Da cinque anni, da quando i talebani hanno ripreso il potere e cancellato ogni diritto femminile, le afghane non hanno mai smesso di esserci: avevano un viso e una voce, hanno ancora speranze che non possono dire e un futuro da scrivere. 
 Per noi è facile dimenticarle: sono una storia già sentita, da scorrere via con un colpo d’indice sul display. Invece eccole, le ha raggiunte la fotografa [Elise Blanchard](https://www.eliseblanchard.fr/), autrice della foto in questa pagina, parte di un reportage che ha fatto il giro del mondo. 
@@ -19,7 +19,7 @@ Fanno colazione (e pranzo, e cena) con pane, foglie di malva e tè. Non hanno Ti
 Invece, in un tempo di algoritmi pensati per metterci davanti agli occhi solo ciò che ci piace, il suo futuro dipende anche dal nostro coraggio di avvicinarci a ciò che non conosciamo.
 
 
-![Avvicinarci a ciò che non conosciamo](https://piero.macchioni.cc/images/vault/posa1.png)
+![Avvicinarci a ciò che non conosciamo](https://piero.macchioni.cc/static/img/vault/posa1.png)
 
 ---
 da [Grazia 26 del 17-12-2026](https://piero.macchioni.cc/posts/2026-12-17-grazia-editor-in-chief/)
