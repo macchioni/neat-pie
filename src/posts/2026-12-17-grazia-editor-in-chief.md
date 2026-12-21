@@ -7,7 +7,7 @@ tags: ["posts", "journalism", "grazia", "magazine"]
 layout: posts
 ---
 
-![omarchy](https://piero.macchioni.cc/images/vault/GRIT_2626_01-Cover-Edicola.png)
+![omarchy](https://piero.macchioni.cc/static/img/vault/GRIT_2626_01-Cover-Edicola.png)
 
 
 Oggi esce un numero di Grazia davvero speciale. L'ho diretto io per una serie di coincidenze che ancora fatico a spiegarmi.
