@@ -7,7 +7,7 @@ tags: ["posts", "journalism", "grazia", "magazine"]
 layout: posts
 ---
 
-![Photo by Elise Blanchard](https://piero.macchioni.cc/static/img/vault/mondo-in-posa.png)
+![Photo by Elise Blanchard](https://piero.macchioni.cc/static/img/vault/mondo-in-posa.jpg)
 
 Ecco dove erano finite le donne afghane. Quelle che i media rappresentano sempre con una figura senza volto nascosta da uno scolorito burqa blu. 
 
